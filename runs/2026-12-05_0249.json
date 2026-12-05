@@ -1,0 +1,1552 @@
+{
+  "date": "2026-12-05",
+  "edition": "2026-12-05",
+  "finished_at": "2026-12-05T02:49:14+01:00",
+  "git_sha": "70461e8",
+  "mode": "real",
+  "trigger": "schedule",
+  "config": {
+    "model": {
+      "rank": "claude-haiku-5-5",
+      "summarize": "claude-haiku-5-5"
+    },
+    "effort": {
+      "rank": "low",
+      "summarize": "medium"
+    },
+    "prompts": {
+      "rank": "v1",
+      "summarize": "v2"
+    }
+  },
+  "counts": {
+    "collected": 256,
+    "after_clean": 135,
+    "selected": 12,
+    "summarized": 12,
+    "raw": 0
+  },
+  "totals": {
+    "seconds": 60.37,
+    "llm_calls": 13,
+    "input_tokens": 51232,
+    "output_tokens": 11393,
+    "thinking_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0.01082
+  },
+  "nodes": [
+    {
+      "node": "collect:hackernews",
+      "duration_s": 0.337,
+      "counts": {
+        "articles": 30
+      }
+    },
+    {
+      "node": "collect:reddit/datascience",
+      "duration_s": 0.127,
+      "counts": {
+        "articles": 0
+      }
+    },
+    {
+      "node": "collect:reddit/MachineLearning",
+      "duration_s": 0.049,
+      "counts": {
+        "articles": 0
+      }
+    },
+    {
+      "node": "collect:bbc/world",
+      "duration_s": 0.291,
+      "counts": {
+        "articles": 37
+      }
+    },
+    {
+      "node": "collect:guardian/world",
+      "duration_s": 0.124,
+      "counts": {
+        "articles": 45
+      }
+    },
+    {
+      "node": "collect:bbc/business",
+      "duration_s": 0.283,
+      "counts": {
+        "articles": 54
+      }
+    },
+    {
+      "node": "collect:franceinfo/economie",
+      "duration_s": 0.524,
+      "counts": {
+        "articles": 20
+      }
+    },
+    {
+      "node": "collect:franceinfo/politique",
+      "duration_s": 0.506,
+      "counts": {
+        "articles": 20
+      }
+    },
+    {
+      "node": "collect:theconversation/fr",
+      "duration_s": 0.399,
+      "counts": {
+        "articles": 50
+      }
+    },
+    {
+      "node": "clean",
+      "duration_s": 0.002,
+      "counts": {
+        "articles_in": 256,
+        "invalid": 0,
+        "undated": 0,
+        "too_old": 114,
+        "duplicates": 7,
+        "articles_out": 135
+      }
+    },
+    {
+      "node": "rank",
+      "duration_s": 14.738,
+      "counts": {
+        "articles_in": 135,
+        "scored": 135,
+        "missing": 0,
+        "invalid": 0
+      }
+    },
+    {
+      "node": "select",
+      "duration_s": 0.0,
+      "counts": {
+        "candidates": 135,
+        "selected": 12,
+        "raw": 0,
+        "duplicate_topics": 0,
+        "rank_failed": 0
+      }
+    },
+    {
+      "node": "fetch_text",
+      "duration_s": 7.475,
+      "counts": {
+        "from_feed": 0,
+        "downloaded": 12,
+        "failed": 0,
+        "too_short": 0,
+        "truncated": 0,
+        "raw": 0,
+        "chars_kept": 52291,
+        "chars_cut": 0
+      }
+    },
+    {
+      "node": "summarize:hackernews",
+      "duration_s": 4.42,
+      "counts": {
+        "input_chars": 4956,
+        "summary_words": 225
+      }
+    },
+    {
+      "node": "summarize:hackernews",
+      "duration_s": 3.805,
+      "counts": {
+        "input_chars": 7831,
+        "summary_words": 190
+      }
+    },
+    {
+      "node": "summarize:hackernews",
+      "duration_s": 3.638,
+      "counts": {
+        "input_chars": 6036,
+        "summary_words": 181
+      }
+    },
+    {
+      "node": "summarize:bbc/world",
+      "duration_s": 5.074,
+      "counts": {
+        "input_chars": 4898,
+        "summary_words": 233
+      }
+    },
+    {
+      "node": "summarize:guardian/world",
+      "duration_s": 5.295,
+      "counts": {
+        "input_chars": 3191,
+        "summary_words": 248
+      }
+    },
+    {
+      "node": "summarize:bbc/world",
+      "duration_s": 5.09,
+      "counts": {
+        "input_chars": 4357,
+        "summary_words": 246
+      }
+    },
+    {
+      "node": "summarize:franceinfo/economie",
+      "duration_s": 3.425,
+      "counts": {
+        "input_chars": 2268,
+        "summary_words": 192
+      }
+    },
+    {
+      "node": "summarize:franceinfo/economie",
+      "duration_s": 4.971,
+      "counts": {
+        "input_chars": 5114,
+        "summary_words": 204
+      }
+    },
+    {
+      "node": "summarize:franceinfo/economie",
+      "duration_s": 2.634,
+      "counts": {
+        "input_chars": 2757,
+        "summary_words": 170
+      }
+    },
+    {
+      "node": "summarize:franceinfo/politique",
+      "duration_s": 3.027,
+      "counts": {
+        "input_chars": 4777,
+        "summary_words": 216
+      }
+    },
+    {
+      "node": "summarize:franceinfo/politique",
+      "duration_s": 2.254,
+      "counts": {
+        "input_chars": 4118,
+        "summary_words": 173
+      }
+    },
+    {
+      "node": "summarize:franceinfo/politique",
+      "duration_s": 1.967,
+      "counts": {
+        "input_chars": 1988,
+        "summary_words": 110
+      }
+    },
+    {
+      "node": "render_epub",
+      "duration_s": 0.013,
+      "counts": {
+        "articles": 12,
+        "raw_posts": 0,
+        "size_bytes": 29877
+      }
+    },
+    {
+      "node": "deliver",
+      "duration_s": 1.416,
+      "counts": {
+        "enabled": 1,
+        "sent": 1
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "task": "rank",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v1",
+      "input_tokens": 19197,
+      "output_tokens": 4014,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 14.737,
+      "cost_usd": 0.0039267,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjkZebFLq1tLqg45j4a",
+      "effort": "low"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2597,
+      "output_tokens": 700,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 4.419,
+      "cost_usd": 0.0006097,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCXPtJKLXbYj9fLBq",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 4035,
+      "output_tokens": 623,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 3.803,
+      "cost_usd": 0.000715,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCWA5gkGJtm72Yeqr",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2879,
+      "output_tokens": 544,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 3.636,
+      "cost_usd": 0.0005599,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCWf5z7AVXWped4AQ",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2722,
+      "output_tokens": 661,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 5.073,
+      "cost_usd": 0.0006027000000000001,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCVRFYPQBFFbVNWCd",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2072,
+      "output_tokens": 711,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 5.295,
+      "cost_usd": 0.0005627000000000001,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCYtLNX2odKFx7PLz",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2484,
+      "output_tokens": 708,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 5.089,
+      "cost_usd": 0.0006024,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCYdoZ8fP52VGhHVX",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2029,
+      "output_tokens": 650,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 3.424,
+      "cost_usd": 0.0005279,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCWQRx6uzRQebSDJt",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 3309,
+      "output_tokens": 660,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 4.97,
+      "cost_usd": 0.0006609000000000001,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnCTRz4hECB5UKFFQ6",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2193,
+      "output_tokens": 546,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 2.634,
+      "cost_usd": 0.0004923,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnT5zwR4qvk1CG372W",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 3044,
+      "output_tokens": 673,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 3.027,
+      "cost_usd": 0.0006409,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnTxb3ieuUZVrWEy8q",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 2741,
+      "output_tokens": 525,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 2.254,
+      "cost_usd": 0.0005366,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnUfzwS4kDNjFjUVP8",
+      "effort": "medium"
+    },
+    {
+      "task": "summarize",
+      "model": "claude-haiku-5-5",
+      "prompt_version": "v2",
+      "input_tokens": 1930,
+      "output_tokens": 378,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "latency_s": 1.967,
+      "cost_usd": 0.00038200000000000007,
+      "stop_reason": "end_turn",
+      "request_id": "req_011ChhjnXMESbodVBmbVfLWN",
+      "effort": "medium"
+    }
+  ],
+  "errors": [
+    {
+      "source": "reddit/datascience",
+      "error": "HTTP 404"
+    },
+    {
+      "source": "reddit/MachineLearning",
+      "error": "HTTP 429"
+    }
+  ],
+  "candidates": [
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 7,
+      "topic": "IA et cryptanalyse NSA",
+      "selected": true
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "score": 3,
+      "topic": "Banques et données sensibles",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Intellectual Debt After Generative AI",
+      "score": 6,
+      "topic": "Dette intellectuelle et IA générative",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Avoiding embarrassment is getting expensive",
+      "score": 2,
+      "topic": "Coût de l'embarras",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 1,
+      "topic": "Suppression pubs Android TV",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "score": 1,
+      "topic": "Hérésies trinitaires",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "score": 3,
+      "topic": "Clé privée eMudhra",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "HN Jobs Trends",
+      "score": 4,
+      "topic": "Tendances emplois tech",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Claude still falls for old jailbreak exploits",
+      "score": 7,
+      "topic": "Failles de jailbreak Claude",
+      "selected": true
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Got PQC?",
+      "score": 4,
+      "topic": "Cryptographie post-quantique",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "An OS with no threads: The Actor Model",
+      "score": 3,
+      "topic": "Système d'exploitation sans threads",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "score": 4,
+      "topic": "Rumeur cassure ECC P-256",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "score": 6,
+      "topic": "Pandoc réécrit en Rust",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "score": 1,
+      "topic": "Livres rares détruits accident",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "score": 4,
+      "topic": "Syntaxe WebAssembly",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "score": 3,
+      "topic": "Courbe elliptique secp256k1",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 3,
+      "topic": "Thunderbird Technologies",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "The spectrum between coding and vibe coding",
+      "score": 6,
+      "topic": "Codage et vibe coding",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "score": 6,
+      "topic": "Mesure capacités des modèles",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Open Source Volumetric Capture",
+      "score": 2,
+      "topic": "Capture volumétrique open source",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "score": 2,
+      "topic": "Darling et Mac OS 9",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "score": 4,
+      "topic": "Jeu 3D écrit par LLM",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "score": 3,
+      "topic": "Mise à jour clés SSH PGP",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "score": 5,
+      "topic": "Nvidia report trimestriel",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "score": 5,
+      "topic": "OpenAI découverte autonome",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Rust (game) is being rewritten in C#",
+      "score": 1,
+      "topic": "Jeu Rust réécrit en C#",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "score": 6,
+      "topic": "OpenAI multiplication matricielle",
+      "selected": true
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "score": 6,
+      "topic": "Benchmarks modèle Minimax",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Post-Quantum GitHub SSH",
+      "score": 4,
+      "topic": "SSH post-quantique GitHub",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "score": 6,
+      "topic": "Explosion centre nucléaire russe",
+      "selected": true
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "score": 5,
+      "topic": "Trump soutient Jensen Huang",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "score": 4,
+      "topic": "John Bolton condamné",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "score": 1,
+      "topic": "Affaire meurtre Abby Choi",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "score": 5,
+      "topic": "Appel Burnham-Macron contesté",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "score": 7,
+      "topic": "Chute actions Nvidia",
+      "selected": true
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "score": 2,
+      "topic": "Diamant Botswana",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "score": 2,
+      "topic": "Tracts survolant Cuba",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "score": 6,
+      "topic": "Emploi américain novembre",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "score": 2,
+      "topic": "Grâce Billie Holiday",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "score": 5,
+      "topic": "Milliardaires record UBS",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "score": 3,
+      "topic": "Jeunes Africains et Chine",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "score": 4,
+      "topic": "Redevance BBC streaming",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "score": 3,
+      "topic": "Enfants retrouvés Irlande",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Wall Street to launch all-night share trading",
+      "score": 6,
+      "topic": "Trading nocturne Wall Street",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "score": 2,
+      "topic": "Arche Trump bloquée",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "score": 2,
+      "topic": "Exécution Nidal Hasan",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "score": 2,
+      "topic": "Zellige Maroc Algérie",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "score": 5,
+      "topic": "Woolworths pratiques trompeuses",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "score": 3,
+      "topic": "Émeutes Papouasie Indonésie",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+      "score": 1,
+      "topic": "Sauvetage inondation Arizona",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "score": 6,
+      "topic": "Accident centre nucléaire russe",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "score": 4,
+      "topic": "Trump et Jensen Huang",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "score": 3,
+      "topic": "Réserve Ol Pejeta Kenya",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+      "score": 1,
+      "topic": "Naufrage plage Cuba",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "score": 4,
+      "topic": "Edmundo González Venezuela",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+      "score": 2,
+      "topic": "Mémorial esclavage Barbade",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+      "score": 2,
+      "topic": "Restitution restes Paris",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "score": 5,
+      "topic": "Canada abandonne cible climat",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+      "score": 3,
+      "topic": "Émeutes Papouasie Indonésie",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "score": 2,
+      "topic": "Verdict meurtre Abby Choi",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+      "score": 3,
+      "topic": "Commission royale Victoria",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Police hunt for gunman after man shot dead at Sydney pub",
+      "score": 1,
+      "topic": "Fusillade pub Sydney",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+      "score": 2,
+      "topic": "Canicule Australie",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
+      "score": 5,
+      "topic": "Supermarchés australiens prix",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
+      "score": 3,
+      "topic": "Exploitation forestière NSW",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+      "score": 1,
+      "topic": "Défilé Dior Dublin",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+      "score": 5,
+      "topic": "Fausse conversation Macron Burnham",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Girl dies after incident on small boat trying to cross Channel",
+      "score": 3,
+      "topic": "Enfant mort Manche",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+      "score": 3,
+      "topic": "Expulsion Andreas Malm",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "score": 6,
+      "topic": "Incendie centre nucléaire russe",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+      "score": 1,
+      "topic": "Nan Goldin Gaza exposition",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+      "score": 3,
+      "topic": "Coalition Eisenkot Israël",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+      "score": 2,
+      "topic": "Maire Reform quitte parti",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+      "score": 4,
+      "topic": "Retraites mineurs britanniques",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "score": 4,
+      "topic": "Projet loi eau Royaume-Uni",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
+      "score": 4,
+      "topic": "Redevance BBC streaming",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
+      "score": 1,
+      "topic": "Cliff Richard album",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+      "score": 2,
+      "topic": "Forêt renommée John Wayne",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Transcript of Jensen Huang’s closed-door congressional testimony released",
+      "score": 6,
+      "topic": "Audition Jensen Huang Congrès",
+      "selected": true
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – US politics live",
+      "score": 3,
+      "topic": "Mike Waltz nouveau rôle",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+      "score": 4,
+      "topic": "Crash F-16 détroit Ormuz",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+      "score": 5,
+      "topic": "Trump et patrons tech",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "score": 6,
+      "topic": "OCDE croissance Royaume-Uni",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "score": 3,
+      "topic": "Cyberattaque services publics UK",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "score": 4,
+      "topic": "Retraites mineurs britanniques",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "score": 6,
+      "topic": "Bitcoin chute chiffrement IA",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "score": 5,
+      "topic": "Puces IA contrebande Chine",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Designer Sir Paul Smith pledges estate to foundation",
+      "score": 1,
+      "topic": "Paul Smith héritage",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "score": 2,
+      "topic": "Budget écossais",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "score": 3,
+      "topic": "Leçons finances Buffett",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "How much ££ on a Secret Santa present?",
+      "score": 1,
+      "topic": "Cadeaux Secret Santa",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+      "score": 1,
+      "topic": "Anthony Boyle cinéma",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Race to find new home for town centre post office",
+      "score": 2,
+      "topic": "Bureau de poste fermeture",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
+      "score": 6,
+      "topic": "IA dans immobilier juridique",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
+      "score": 4,
+      "topic": "Poids lourds Saint-Sulpice",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+      "score": 6,
+      "topic": "Lactalis prix du lait",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Christine Lagarde élue présidente du Forum économique mondial",
+      "score": 5,
+      "topic": "Lagarde Forum économique mondial",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan",
+      "score": 6,
+      "topic": "Alan et IA assurance",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Paris : les émeutes de l'automne ont-elles refroidi les touristes étrangers pour Noël ?",
+      "score": 5,
+      "topic": "Tourisme Paris émeutes",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"On dirait un mini-TGV\" : les nouveaux trains Oxygène dévoilés par la SNCF",
+      "score": 4,
+      "topic": "Trains Oxygène SNCF",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
+      "score": 6,
+      "topic": "Fermeture fret Vatry",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"Il y a quelque chose qui ne va pas\" : des matelas chinois vendus à des prix imbattables font polémique",
+      "score": 5,
+      "topic": "Matelas chinois concurrence",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"Les poules, je voudrais qu'elles soient en liberté\" : bras de fer dans l'Ain autour de l'installation d'un poulailler industriel pouvant accueillir près de 40 000 animaux",
+      "score": 3,
+      "topic": "Poulailler industriel Ain",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Les frais d'entretien des voitures ont augmenté de 20 % en trois ans, selon une étude",
+      "score": 5,
+      "topic": "Coût entretien automobile",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France",
+      "score": 7,
+      "topic": "OCDE prévision croissance mondiale",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Maisons fissurées : trois habitations individuelles sur cinq sont exposées au retrait-gonflement des argiles en France",
+      "score": 5,
+      "topic": "Retrait-gonflement des argiles",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
+      "score": 4,
+      "topic": "Dette publique Le Maire",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Les wrapped Spotify sont sortis et tout le monde cherche son \"sosie audio\"",
+      "score": 1,
+      "topic": "Spotify Wrapped",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?",
+      "score": 6,
+      "topic": "Niches fiscales coût",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "VIDEO. La dette est \"un mal français qui ne date pas des dix dernières années\" : Roland Lescure, ministre de l'Economie, dans les fauteuils rouges de \"Complément d'enquête\"",
+      "score": 6,
+      "topic": "Dette publique France",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Pourquoi il sera impossible de faire un virement bancaire entre Noël et Nouvel An",
+      "score": 5,
+      "topic": "Virements suspendus fin d'année",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Des ultra-riches français échappent-ils à l'impôt sur le revenu ?",
+      "score": 6,
+      "topic": "Impôt ultra-riches France",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
+      "score": 6,
+      "topic": "Budget 2027 fiscalité retraités",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Jordan Bardella bloqué par des manifestants en Guadeloupe",
+      "score": 3,
+      "topic": "Bardella bloqué Guadeloupe",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Glucksmann en meeting, Hollande en embuscade",
+      "score": 3,
+      "topic": "Glucksmann meeting présidentielle",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "REPORTAGE. \"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+      "score": 6,
+      "topic": "Convention citoyenne sur l'IA",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN",
+      "score": 3,
+      "topic": "Hommage attentat Trappes",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Le militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"",
+      "score": 3,
+      "topic": "Expulsion Andreas Malm",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
+      "score": 3,
+      "topic": "Attentat Trappes polémique",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+      "score": 4,
+      "topic": "Ambassadeur convoqué Moscou",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Et si on votait dès 16 ans ?",
+      "score": 4,
+      "topic": "Vote à 16 ans",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Le Parlement adopte une loi favorisant les \"réparations résilientes\" après une catastrophe naturelle",
+      "score": 5,
+      "topic": "Réparations résilientes catastrophes",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "REPLAY. \"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
+      "score": 3,
+      "topic": "Hollande candidature 2027",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+      "score": 4,
+      "topic": "Mise en examen RN surfacturations",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
+      "score": 3,
+      "topic": "Glucksmann meeting podcast",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Après sa condamnation dans l'affaire libyenne, Nicolas Sarkozy assure de nouveau être \"innocent\"",
+      "score": 3,
+      "topic": "Sarkozy condamnation appel",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Jordan Bardella chahuté en Guadeloupe",
+      "score": 3,
+      "topic": "Bardella hué Guadeloupe",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+      "score": 5,
+      "topic": "Ingérence fausse conversation",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "\"Franc-Jeu\". Avec Édouard Philippe",
+      "score": 3,
+      "topic": "Édouard Philippe entretien",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels",
+      "score": 5,
+      "topic": "Violences périscolaire Paris",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Le député insoumis Raphaël Arnault porte plainte contre le préfet des Hauts-de-Seine après l'interdiction de sa conférence à Nanterre",
+      "score": 3,
+      "topic": "Interdiction conférence Arnault",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Jordan Bardella envisage de porter plainte après avoir été encerclé par des militants en Guadeloupe",
+      "score": 3,
+      "topic": "Bardella encerclé Guadeloupe",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "La présence du RN à l'hommage national aux victimes de l'attentat raciste de Trappes suscite la polémique",
+      "score": 3,
+      "topic": "Présence RN hommage Trappes",
+      "selected": false
+    },
+    {
+      "source": "theconversation/fr",
+      "section": "france",
+      "title": "La droite au pouvoir en Espagne pourrait transformer la politique de l’UE face à la crise migratoire",
+      "score": 4,
+      "topic": "Extrême droite Espagne migration",
+      "selected": false
+    },
+    {
+      "source": "theconversation/fr",
+      "section": "france",
+      "title": "Des pistes de solutions pour mieux soutenir les femmes et les enfants victimes de violences domestiques",
+      "score": 3,
+      "topic": "Violences domestiques solutions",
+      "selected": false
+    }
+  ]
+}
