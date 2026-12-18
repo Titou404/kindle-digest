@@ -1,6 +1,11 @@
 {
   "runs": [
     {
+      "file": "2026-12-18_2348.json",
+      "finished_at": "2026-12-18T23:48:48+01:00",
+      "trigger": "schedule"
+    },
+    {
       "file": "2026-12-17_2349.json",
       "finished_at": "2026-12-17T23:49:03+01:00",
       "trigger": "schedule"
