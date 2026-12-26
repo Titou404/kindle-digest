@@ -1,0 +1,1016 @@
+{
+  "date": "2026-12-26",
+  "edition": "2026-12-27",
+  "finished_at": "2026-12-26T23:48:07+01:00",
+  "git_sha": "c318dc9",
+  "mode": "real",
+  "trigger": "schedule",
+  "config": {
+    "model": {
+      "rank": "claude-haiku-5-5",
+      "summarize": "claude-haiku-5-5"
+    },
+    "effort": {
+      "rank": "low",
+      "summarize": "medium"
+    },
+    "prompts": {
+      "rank": "v1",
+      "summarize": "v2"
+    }
+  },
+  "counts": {
+    "collected": 244,
+    "after_clean": 86,
+    "selected": 12,
+    "summarized": 0,
+    "raw": 0
+  },
+  "totals": {
+    "seconds": 35.45,
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0
+  },
+  "nodes": [
+    {
+      "node": "collect:hackernews",
+      "duration_s": 0.461,
+      "counts": {
+        "articles": 29
+      }
+    },
+    {
+      "node": "collect:reddit/datascience",
+      "duration_s": 0.112,
+      "counts": {
+        "articles": 0
+      }
+    },
+    {
+      "node": "collect:reddit/MachineLearning",
+      "duration_s": 0.047,
+      "counts": {
+        "articles": 0
+      }
+    },
+    {
+      "node": "collect:bbc/world",
+      "duration_s": 0.141,
+      "counts": {
+        "articles": 30
+      }
+    },
+    {
+      "node": "collect:guardian/world",
+      "duration_s": 0.194,
+      "counts": {
+        "articles": 45
+      }
+    },
+    {
+      "node": "collect:bbc/business",
+      "duration_s": 0.144,
+      "counts": {
+        "articles": 50
+      }
+    },
+    {
+      "node": "collect:franceinfo/economie",
+      "duration_s": 0.425,
+      "counts": {
+        "articles": 20
+      }
+    },
+    {
+      "node": "collect:franceinfo/politique",
+      "duration_s": 0.448,
+      "counts": {
+        "articles": 20
+      }
+    },
+    {
+      "node": "collect:theconversation/fr",
+      "duration_s": 0.45,
+      "counts": {
+        "articles": 50
+      }
+    },
+    {
+      "node": "clean",
+      "duration_s": 0.002,
+      "counts": {
+        "articles_in": 244,
+        "invalid": 0,
+        "undated": 0,
+        "too_old": 158,
+        "duplicates": 0,
+        "articles_out": 86
+      }
+    },
+    {
+      "node": "rank",
+      "duration_s": 0.086,
+      "counts": {
+        "articles_in": 86,
+        "scored": 0,
+        "missing": 86,
+        "invalid": 0
+      }
+    },
+    {
+      "node": "select",
+      "duration_s": 0.0,
+      "counts": {
+        "candidates": 86,
+        "selected": 12,
+        "raw": 0,
+        "duplicate_topics": 0,
+        "rank_failed": 1
+      }
+    },
+    {
+      "node": "fetch_text",
+      "duration_s": 3.081,
+      "counts": {
+        "from_feed": 3,
+        "downloaded": 9,
+        "failed": 0,
+        "too_short": 0,
+        "truncated": 2,
+        "raw": 0,
+        "chars_kept": 93592,
+        "chars_cut": 6883
+      }
+    },
+    {
+      "node": "summarize:hackernews",
+      "duration_s": 0.062,
+      "counts": {
+        "input_chars": 19998,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:hackernews",
+      "duration_s": 0.058,
+      "counts": {
+        "input_chars": 19994,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:hackernews",
+      "duration_s": 0.06,
+      "counts": {
+        "input_chars": 5054,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:guardian/world",
+      "duration_s": 0.063,
+      "counts": {
+        "input_chars": 3997,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:bbc/world",
+      "duration_s": 0.061,
+      "counts": {
+        "input_chars": 2131,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:bbc/world",
+      "duration_s": 0.056,
+      "counts": {
+        "input_chars": 4289,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:franceinfo/economie",
+      "duration_s": 0.062,
+      "counts": {
+        "input_chars": 2575,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:franceinfo/economie",
+      "duration_s": 0.064,
+      "counts": {
+        "input_chars": 3712,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:franceinfo/economie",
+      "duration_s": 0.048,
+      "counts": {
+        "input_chars": 4022,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:theconversation/fr",
+      "duration_s": 0.045,
+      "counts": {
+        "input_chars": 9490,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:theconversation/fr",
+      "duration_s": 0.05,
+      "counts": {
+        "input_chars": 10742,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "summarize:theconversation/fr",
+      "duration_s": 0.046,
+      "counts": {
+        "input_chars": 7588,
+        "summary_words": 0
+      }
+    },
+    {
+      "node": "render_epub",
+      "duration_s": 0.006,
+      "counts": {
+        "articles": 12,
+        "raw_posts": 0,
+        "size_bytes": 14197
+      }
+    },
+    {
+      "node": "deliver",
+      "duration_s": 2.101,
+      "counts": {
+        "enabled": 1,
+        "sent": 1
+      }
+    }
+  ],
+  "llm_calls": [],
+  "errors": [
+    {
+      "source": "reddit/datascience",
+      "error": "HTTP 404"
+    },
+    {
+      "source": "reddit/MachineLearning",
+      "error": "HTTP 404"
+    },
+    {
+      "source": "rank",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:hackernews",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:hackernews",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:hackernews",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:guardian/world",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:bbc/world",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:bbc/world",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:franceinfo/economie",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:franceinfo/economie",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:franceinfo/economie",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:theconversation/fr",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:theconversation/fr",
+      "error": "AuthenticationError"
+    },
+    {
+      "source": "summarize:theconversation/fr",
+      "error": "AuthenticationError"
+    }
+  ],
+  "candidates": [
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Logic Theorist",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Moonotype: A font that runs Lua",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "My blog does not have DNSSEC any more",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "C/C++: Faster Than Light Compiler",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Embrace the suck",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Reflections on Gandhi (1949)",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "hackernews",
+      "section": "data",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "US storm continues to disrupt holiday travel",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/world",
+      "section": "monde",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "King Charles wins Christmas Day TV ratings battle",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "guardian/world",
+      "section": "monde",
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Are influencers changing the way we see car boot sales?",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "bbc/business",
+      "section": "eco",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Champagne, foie gras, chocolat… Les commerçants renforcent la surveillance face aux vols durant les fêtes",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ?",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"C'est la plus belle récompense\" : avant d'animer la soirée du 31 décembre, Stéphane Bern dévoile son réveillon du Nouvel An idéal",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Quand le père Noël se trompe, les déçus rapportent leurs cadeaux en magasin",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Attention aux escrocs dans la seconde main par Internet",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Groupe WhatsApp en entreprise : une utilisation à double tranchant",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/economie",
+      "section": "eco",
+      "title": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "franceinfo/politique",
+      "section": "france",
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    },
+    {
+      "source": "theconversation/fr",
+      "section": "france",
+      "title": "L’IA deviendra-t-elle consciente ? La mauvaise question",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "theconversation/fr",
+      "section": "france",
+      "title": "Forêts du bassin du Congo : comment leur éviter le sort que les incendies ont réservé à l’Amazonie",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "theconversation/fr",
+      "section": "france",
+      "title": "Coraux : certaines espèces peuvent évoluer rapidement face au réchauffement de l’océan, mais pas toutes",
+      "score": 0,
+      "topic": "",
+      "selected": true
+    },
+    {
+      "source": "theconversation/fr",
+      "section": "france",
+      "title": "Journalisme et défiance : comment la presse locale peut regagner la confiance des communautés noires aux États-Unis",
+      "score": 0,
+      "topic": "",
+      "selected": false
+    }
+  ]
+}
